@@ -33,6 +33,9 @@
 
 # use bundled cbindgen
 # currently enabled as updating all rust deps would take eons
+# as of Thunderbird 160 and Rust 1.100, vendoring cbindgen changes and require now sync.
+# please use vendoring script from Fedora: gen_cbindgen-vendor.sh
+# or manually run cargo vendor but after it run additional synchronization step included in this scrip
 %global use_bundled_cbindgen  1
 
 # Optional Qt 6 build. The default (GTK) build is always done; enabling Qt
@@ -214,7 +217,7 @@
 
 Summary:	Full-featured email, RSS, and newsgroup client
 Name:		thunderbird
-Version:	160.0
+Version:	161.0
 Release:	1
 License:	MPL
 Group:		Networking/Mail
@@ -227,6 +230,7 @@ Source12:       mozilla-thunderbird-omv-default-prefs.js
 Source30:       mozilla-thunderbird-open-browser.sh
 Source31:       mozilla-thunderbird-open-browser-xdg.sh
 Source100:	thunderbird.rpmlintrc
+Source101:	https://src.fedoraproject.org/rpms/thunderbird/blob/rawhide/f/gen_cbindgen-vendor.sh
 Source303:	thunderbird.desktop
 # Language package template
 Source401:	thunderbird-l10n-template.in
