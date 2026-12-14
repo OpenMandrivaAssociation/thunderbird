@@ -217,7 +217,7 @@
 
 Summary:	Full-featured email, RSS, and newsgroup client
 Name:		thunderbird
-Version:	161.0
+Version:	162.0
 Release:	1
 License:	MPL
 Group:		Networking/Mail
@@ -346,7 +346,7 @@ BuildRequires:	pkgconfig(libnotify)
 BuildRequires:  pkgconfig(libpulse)
 BuildRequires:	pkgconfig(libstartup-notification-1.0)
 BuildRequires:	pkgconfig(nspr)
-BuildRequires:	pkgconfig(nss) >= 3.125
+BuildRequires:	pkgconfig(nss) >= 3.134
 BuildRequires:	pkgconfig(xft)
 BuildRequires:	pkgconfig(xt)
 BuildRequires:	pkgconfig(vpx) >= 0.9.7
