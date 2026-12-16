@@ -36,7 +36,7 @@
 # as of Thunderbird 160 and Rust 1.100, vendoring cbindgen changes and require now sync.
 # please use vendoring script from Fedora: gen_cbindgen-vendor.sh
 # or manually run cargo vendor but after it run additional synchronization step included in this scrip
-%global use_bundled_cbindgen  1
+%global use_bundled_cbindgen  0
 
 # Optional Qt 6 build. The default (GTK) build is always done; enabling Qt
 # results in a WebKitGTK-style double build producing a separate
